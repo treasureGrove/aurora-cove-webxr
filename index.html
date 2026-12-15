@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>潮汐小湾 · 极光之夜</title><link rel="icon" href="./icon.png">
+<style>
+*{box-sizing:border-box}body{margin:0;overflow:hidden;color:#fff9ea;background:#061932;font:15px/1.5 system-ui,'Microsoft Yahei',sans-serif}canvas{touch-action:none;display:block;width:100vw;height:100vh;cursor:crosshair}#boot{position:fixed;inset:0;display:grid;place-content:center;text-align:center;color:#ace5e7;letter-spacing:.1em;background:radial-gradient(ellipse at 50% 30%,#185167,#040e21 85%);z-index:2}#boot img{width:min(600px,78vw);margin:0 auto 24px}#controls{position:fixed;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;align-items:center;right:2.2vw;top:3vh;max-width:96vw}button,#mode{font:inherit;border-radius:24px;background:#071424bb;color:#fffbee;padding:.55em 1.2em;border:1px solid #9edfe347;backdrop-filter:blur(12px)}#mode{font-size:12px;color:#c0edeb}button{cursor:pointer}button:hover,button:focus-visible{border-color:#fff2d2}#enter{background:#fae3b2;color:#182737;font-weight:bold}#status{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}[hidden]{display:none!important}@media(max-width:660px){#controls{font-size:12px;top:1vh}#mode{font-size:10px}}
+</style></head><body>
+<canvas id="bay" aria-label="三维海湾，选择左中右水纹抛竿"></canvas>
+<div id="boot"><img src="./title.png" alt="潮汐小湾"><span id="loading">正在靠岸…</span><button id="retry" hidden onclick="location.reload()">重新连接</button></div>
+<div id="controls" hidden><span id="mode">平面 3D</span><button id="sound" aria-pressed="false">静音</button><button id="enter" hidden>进入 VR</button></div>
+<output id="status" aria-live="polite"></output><script src="./game.js"></script></body></html>
